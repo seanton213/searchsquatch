@@ -2,6 +2,9 @@
 Common search patterns — full-text, fuzzy, filtered, and aggregations.
 """
 
+from __future__ import annotations
+
+from typing import Optional
 from elasticsearch import Elasticsearch
 
 
@@ -39,8 +42,8 @@ def filtered_search(
     es: Elasticsearch,
     index: str,
     query: str,
-    tags: list[str] | None = None,
-    min_rating: float | None = None,
+    tags: Optional[list[str]] = None,
+    min_rating: Optional[float] = None,
 ) -> dict:
     filters = []
     if tags:

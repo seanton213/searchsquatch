@@ -2,6 +2,8 @@
 Create the index with a mapping and bulk-load documents into it.
 """
 
+from __future__ import annotations
+
 from elasticsearch import Elasticsearch
 from elasticsearch.helpers import bulk
 
